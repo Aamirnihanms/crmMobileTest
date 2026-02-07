@@ -1,0 +1,45 @@
+# Expo / React Native
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Native
+*.jks
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Android/iOS (uncomment if you are using Expo CNG and don't want to commit native code)
+android/
+ios/
+
+# Coverage
+coverage/
+*.lcov
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
